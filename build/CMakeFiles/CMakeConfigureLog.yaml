@@ -11,180 +11,6 @@ events:
   -
     kind: "find-v1"
     backtrace:
-      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeNinjaFindMake.cmake:5 (find_program)"
-      - "CMakeLists.txt:2 (project)"
-    mode: "program"
-    variable: "CMAKE_MAKE_PROGRAM"
-    description: "Program used to build from build.ninja files."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "ninja-build"
-      - "ninja"
-      - "samu"
-    candidate_directories:
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/Users/iT/.gemini/antigravity/bin/"
-      - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
-      - "C:/Windows/System32/"
-      - "C:/Windows/"
-      - "C:/Windows/System32/wbem/"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
-      - "C:/Windows/System32/OpenSSH/"
-      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Program Files/HP/OMEN-Broadcast/Common/"
-      - "C:/ProgramData/chocolatey/bin/"
-      - "C:/Program Files/dotnet/"
-      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
-      - "C:/Program Files/nodejs/"
-      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
-      - "C:/Program Files/Git/cmd/"
-      - "C:/Users/iT/.local/bin/"
-      - "C:/Users/iT/msys64/mingw64/bin/"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Users/iT/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/iT/AppData/Local/Python/bin/"
-      - "C:/Users/iT/AppData/Roaming/npm/"
-      - "C:/Users/iT/AppData/Local/Programs/cursor/resources/app/bin/"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Users/iT/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
-    searched_directories:
-      - "C:/msys64/ucrt64/bin/ninja-build.com"
-      - "C:/msys64/ucrt64/bin/ninja-build.exe"
-      - "C:/msys64/ucrt64/bin/ninja-build"
-      - "C:/msys64/ucrt64/bin/ninja.com"
-    found: "C:/msys64/ucrt64/bin/ninja.exe"
-    search_context:
-      ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:/Users/iT/.gemini/antigravity/bin"
-        - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
-        - "C:\\windows\\system32"
-        - "C:\\windows"
-        - "C:\\windows\\System32\\Wbem"
-        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\windows\\System32\\OpenSSH\\"
-        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Program Files\\HP\\OMEN-Broadcast\\Common"
-        - "C:\\ProgramData\\chocolatey\\bin"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\nodejs\\"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:\\Users\\iT\\.local\\bin"
-        - "C:\\Users\\iT\\msys64\\mingw64\\bin"
-        - "C:\\Users\\iT\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Users\\iT\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\iT\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\iT\\AppData\\Roaming\\npm"
-        - "C:\\Users\\iT\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
-        - "C:\\Users\\iT\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Users\\iT\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
-        - "C:\\Users\\iT\\AppData\\Local\\Microsoft\\WindowsApps"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompiler.cmake:63 (find_program)"
-      - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
-      - "CMakeLists.txt:2 (project)"
-    mode: "program"
-    variable: "CMAKE_CXX_COMPILER"
-    description: "CXX compiler"
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: false
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "c++"
-      - "g++"
-      - "cl"
-      - "bcc"
-      - "icx"
-      - "clang++"
-      - "dpclang++"
-    candidate_directories:
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/Users/iT/.gemini/antigravity/bin/"
-      - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
-      - "C:/Windows/System32/"
-      - "C:/Windows/"
-      - "C:/Windows/System32/wbem/"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
-      - "C:/Windows/System32/OpenSSH/"
-      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Program Files/HP/OMEN-Broadcast/Common/"
-      - "C:/ProgramData/chocolatey/bin/"
-      - "C:/Program Files/dotnet/"
-      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
-      - "C:/Program Files/nodejs/"
-      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
-      - "C:/Program Files/Git/cmd/"
-      - "C:/Users/iT/.local/bin/"
-      - "C:/Users/iT/msys64/mingw64/bin/"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Users/iT/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/iT/AppData/Local/Python/bin/"
-      - "C:/Users/iT/AppData/Roaming/npm/"
-      - "C:/Users/iT/AppData/Local/Programs/cursor/resources/app/bin/"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Users/iT/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
-    searched_directories:
-      - "C:/msys64/ucrt64/bin/c++.com"
-    found: "C:/msys64/ucrt64/bin/c++.exe"
-    search_context:
-      ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:/Users/iT/.gemini/antigravity/bin"
-        - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
-        - "C:\\windows\\system32"
-        - "C:\\windows"
-        - "C:\\windows\\System32\\Wbem"
-        - "C:\\windows\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\windows\\System32\\OpenSSH\\"
-        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Program Files\\HP\\OMEN-Broadcast\\Common"
-        - "C:\\ProgramData\\chocolatey\\bin"
-        - "C:\\Program Files\\dotnet\\"
-        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
-        - "C:\\Program Files\\nodejs\\"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\msys64\\ucrt64\\bin"
-        - "C:\\Users\\iT\\.local\\bin"
-        - "C:\\Users\\iT\\msys64\\mingw64\\bin"
-        - "C:\\Users\\iT\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\Users\\iT\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\iT\\AppData\\Local\\Python\\bin"
-        - "C:\\Users\\iT\\AppData\\Roaming\\npm"
-        - "C:\\Users\\iT\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
-        - "C:\\Users\\iT\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim"
-        - "C:\\Users\\iT\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts"
-        - "C:\\Users\\iT\\AppData\\Local\\Microsoft\\WindowsApps"
-  -
-    kind: "find-v1"
-    backtrace:
       - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
       - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
       - "C:/msys64/ucrt64/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
@@ -208,8 +34,10 @@ events:
       - "C:/msys64/ucrt64/share/cmake/Modules/"
     found: "C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -250,7 +78,7 @@ events:
       - "CMakeLists.txt:2 (project)"
     message: |
       Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: C:/msys64/ucrt64/bin/c++.exe 
+      Compiler: C:/msys64/ucrt64/bin/g++.exe 
       Build flags: 
       Id flags:  
       
@@ -261,7 +89,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
       
       The CXX compiler identification is GNU, found in:
-        D:/uni/OOP/project/build/CMakeFiles/4.5.1/CompilerIdCXX/a.exe
+        D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/4.5.1/CompilerIdCXX/a.exe
       
   -
     kind: "find-v1"
@@ -312,8 +140,10 @@ events:
       - "C:/msys64/ucrt64/bin/ar.com"
     found: "C:/msys64/ucrt64/bin/ar.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -394,8 +224,10 @@ events:
       - "C:/msys64/ucrt64/bin/ranlib.com"
     found: "C:/msys64/ucrt64/bin/ranlib.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -476,8 +308,10 @@ events:
       - "C:/msys64/ucrt64/bin/strip.com"
     found: "C:/msys64/ucrt64/bin/strip.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -558,8 +392,10 @@ events:
       - "C:/msys64/ucrt64/bin/ld.com"
     found: "C:/msys64/ucrt64/bin/ld.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -640,8 +476,10 @@ events:
       - "C:/msys64/ucrt64/bin/nm.com"
     found: "C:/msys64/ucrt64/bin/nm.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -722,8 +560,10 @@ events:
       - "C:/msys64/ucrt64/bin/objdump.com"
     found: "C:/msys64/ucrt64/bin/objdump.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -804,8 +644,10 @@ events:
       - "C:/msys64/ucrt64/bin/objcopy.com"
     found: "C:/msys64/ucrt64/bin/objcopy.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -886,8 +728,10 @@ events:
       - "C:/msys64/ucrt64/bin/readelf.com"
     found: "C:/msys64/ucrt64/bin/readelf.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -968,8 +812,10 @@ events:
       - "C:/msys64/ucrt64/bin/dlltool.com"
     found: "C:/msys64/ucrt64/bin/dlltool.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -1050,8 +896,10 @@ events:
       - "C:/msys64/ucrt64/bin/addr2line.com"
     found: "C:/msys64/ucrt64/bin/addr2line.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -1206,8 +1054,10 @@ events:
       - "C:/Users/iT/AppData/Local/Python/pythoncore-3.14-64/Scripts/tapi"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -1300,8 +1150,10 @@ events:
       - "C:/msys64/ucrt64/bin/gcc-ar.com"
     found: "C:/msys64/ucrt64/bin/gcc-ar.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -1394,8 +1246,10 @@ events:
       - "C:/msys64/ucrt64/bin/gcc-ranlib.com"
     found: "C:/msys64/ucrt64/bin/gcc-ranlib.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -1451,6 +1305,9 @@ events:
       - "windres"
     candidate_directories:
       - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/ucrt64/sbin/"
+      - "C:/msys64/ucrt64/"
+      - "C:/msys64/ucrt64/bin/"
       - "C:/Users/iT/.gemini/antigravity/bin/"
       - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
       - "C:/Windows/System32/"
@@ -1481,9 +1338,6 @@ events:
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/msys64/ucrt64/sbin/"
-      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/"
       - "C:/Program Files (x86)/TicTacToeOOP/sbin/"
       - "C:/Program Files (x86)/TicTacToeOOP/"
@@ -1491,8 +1345,10 @@ events:
       - "C:/msys64/ucrt64/bin/windres.com"
     found: "C:/msys64/ucrt64/bin/windres.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -1539,8 +1395,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-skn5n2"
-      binary: "D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-skn5n2"
+      source: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-3mlch3"
+      binary: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-3mlch3"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1551,19 +1407,19 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: 'D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-skn5n2'
+        Change Dir: 'D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-3mlch3'
         
-        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_dedd0
-        [1/2] C:\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj -c C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_f0e83
+        [1/2] C:\\msys64\\ucrt64\\bin\\g++.exe   -v -o CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj -c C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
-        COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe
+        COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\g++.exe
         Target: x86_64-w64-mingw32
         Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,c++,ada,fortran,lto,objc,obj-c++,jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.0 (Rev7, Built by MSYS2 project) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_dedd0.dir/'
-         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_dedd0.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\iT\\AppData\\Local\\Temp\\ccmM1tqz.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_f0e83.dir/'
+         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f0e83.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\iT\\AppData\\Local\\Temp\\ccJXIQd9.s
         GNU C++20 (Rev7, Built by MSYS2 project) version 16.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 16.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
@@ -1586,15 +1442,15 @@ events:
          C:/msys64/ucrt64/bin/../../ucrt64/include
         End of search list.
         Compiler executable checksum: 2c9f525242d4629fc574be603938ef7f
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_dedd0.dir/'
-         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\iT\\AppData\\Local\\Temp\\ccmM1tqz.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_f0e83.dir/'
+         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\iT\\AppData\\Local\\Temp\\ccJXIQd9.s
         GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726
         COMPILER_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/msys64/ucrt64/bin/../../ucrt64/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.'
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl,-v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_dedd0.exe -Wl,--out-implib,libcmTC_dedd0.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\g++.exe  -v -Wl,-v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_f0e83.exe -Wl,--out-implib,libcmTC_f0e83.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
-        COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe
+        COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\g++.exe
         COLLECT_LTO_WRAPPER=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe
         Target: x86_64-w64-mingw32
         Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c,c++,ada,fortran,lto,objc,obj-c++,jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7, Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin
@@ -1603,12 +1459,12 @@ events:
         gcc version 16.2.0 (Rev7, Built by MSYS2 project) 
         COMPILER_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/;C:/msys64/ucrt64/bin/../lib/gcc/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/;C:/msys64/ucrt64/bin/../../ucrt64/lib/../lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/;C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../;C:/msys64/ucrt64/bin/../../ucrt64/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dedd0.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_dedd0.'
-         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_dedd0.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dedd0.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f0e83.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_f0e83.'
+         C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_f0e83.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f0e83.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
         collect2 version 16.2.0
-        C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_dedd0.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dedd0.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
+        C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_f0e83.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f0e83.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o
         GNU ld (GNU Binutils) 2.47.20260726
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dedd0.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_dedd0.'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f0e83.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_f0e83.'
         
       exitCode: 0
   -
@@ -1647,19 +1503,19 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: 'D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-skn5n2']
+        ignore line: [Change Dir: 'D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-3mlch3']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_dedd0]
-        ignore line: [[1/2] C:\\msys64\\ucrt64\\bin\\c++.exe   -v -o CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj -c C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_f0e83]
+        ignore line: [[1/2] C:\\msys64\\ucrt64\\bin\\g++.exe   -v -o CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj -c C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe]
+        ignore line: [COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\g++.exe]
         ignore line: [Target: x86_64-w64-mingw32]
         ignore line: [Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c c++ ada fortran lto objc obj-c++ jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7  Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin]
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.0 (Rev7  Built by MSYS2 project) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_dedd0.dir/']
-        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_dedd0.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\iT\\AppData\\Local\\Temp\\ccmM1tqz.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_f0e83.dir/']
+        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/cc1plus.exe -quiet -v -iprefix C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/ -isysroot C:/msys64/ucrt64/bin/../../ucrt64 -D_REENTRANT C:/msys64/ucrt64/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_f0e83.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=nocona -version -o C:\\Users\\iT\\AppData\\Local\\Temp\\ccJXIQd9.s]
         ignore line: [GNU C++20 (Rev7  Built by MSYS2 project) version 16.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
@@ -1682,8 +1538,8 @@ events:
         ignore line: [ C:/msys64/ucrt64/bin/../../ucrt64/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 2c9f525242d4629fc574be603938ef7f]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_dedd0.dir/']
-        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\iT\\AppData\\Local\\Temp\\ccmM1tqz.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_f0e83.dir/']
+        ignore line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\iT\\AppData\\Local\\Temp\\ccJXIQd9.s]
         ignore line: [GNU assembler version 2.47 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.47.20260726]
         ignore line: [COMPILER_PATH=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/]
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/]
@@ -1696,10 +1552,10 @@ events:
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
         ignore line: [C:/msys64/ucrt64/bin/../../ucrt64/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe  -v -Wl -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_dedd0.exe -Wl --out-implib libcmTC_dedd0.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\g++.exe  -v -Wl -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_f0e83.exe -Wl --out-implib libcmTC_f0e83.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\c++.exe]
+        ignore line: [COLLECT_GCC=C:\\msys64\\ucrt64\\bin\\g++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe]
         ignore line: [Target: x86_64-w64-mingw32]
         ignore line: [Configured with: ../gcc-16.2.0/configure --prefix=/ucrt64 --with-sysroot=/ucrt64 --with-build-sysroot=D:/M/msys64/ucrt64 --with-local-prefix=/local --with-native-system-header-dir=/include --libexecdir=/ucrt64/lib --enable-bootstrap --enable-checking=release --with-arch=nocona --with-tune=generic --enable-mingw-wildcard --enable-languages=c c++ ada fortran lto objc obj-c++ jit --enable-threads=posix --enable-tls --enable-fully-dynamic-string --enable-libstdcxx-time --disable-libstdcxx-pch --enable-libgomp --disable-libssp --disable-multilib --disable-rpath --disable-win32-registry --disable-nls --disable-werror --disable-symvers --with-system-zlib --with-isl --with-pkgversion='Rev7  Built by MSYS2 project' --with-bugurl=https://github.com/msys2/MINGW-packages/issues --disable-libstdcxx-debug --enable-plugin]
@@ -1717,13 +1573,13 @@ events:
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../]
         ignore line: [C:/msys64/ucrt64/bin/../../ucrt64/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_dedd0.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_dedd0.']
-        link line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_dedd0.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dedd0.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f0e83.exe' '-shared-libgcc' '-mtune=generic' '-march=nocona' '-dumpdir' 'cmTC_f0e83.']
+        link line: [ C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_f0e83.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f0e83.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore, skip following value
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll] ==> skip value of -plugin
           arg [-plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
@@ -1746,7 +1602,7 @@ events:
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_dedd0.exe] ==> skip value of -o
+          arg [cmTC_f0e83.exe] ==> skip value of -o
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o]
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o]
           arg [-LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0] ==> dir [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0]
@@ -1758,9 +1614,9 @@ events:
           arg [-LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..] ==> dir [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../..]
           arg [-LC:/msys64/ucrt64/bin/../../ucrt64/lib] ==> dir [C:/msys64/ucrt64/bin/../../ucrt64/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_dedd0.dll.a] ==> ignore
+          arg [libcmTC_f0e83.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -1786,9 +1642,9 @@ events:
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o]
           arg [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> obj [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
         ignore line: [collect2 version 16.2.0]
-        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_dedd0.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dedd0.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
-        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_dedd0.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dedd0.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
-        ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\cco5nnII.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_dedd0.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_dedd0.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_dedd0.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
+        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_f0e83.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f0e83.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe]
+        link line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_f0e83.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f0e83.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o] ==> linker architecture flags [-m;i386pep]
+        ignore line: [C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll -plugin-opt=C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\iT\\AppData\\Local\\Temp\\ccMmbHdc.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lkernel32 --sysroot=C:/msys64/ucrt64/bin/../../ucrt64 -m i386pep -Bdynamic -o cmTC_f0e83.exe C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/crt2.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0 -LC:/msys64/ucrt64/bin/../lib/gcc -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib -LC:/msys64/ucrt64/bin/../../ucrt64/lib/../lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/lib -LC:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../.. -LC:/msys64/ucrt64/bin/../../ucrt64/lib -v CMakeFiles/cmTC_f0e83.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f0e83.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc_s -lgcc -lmingwex -lmsvcrt -lkernel32 C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/default-manifest.o C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o]
         linker tool for 'CXX': C:/msys64/ucrt64/x86_64-w64-mingw32/bin/ld.exe -m;i386pep
         remove lib [msvcrt]
         remove lib [msvcrt]
@@ -1836,8 +1692,8 @@ events:
     checks:
       - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
     directories:
-      source: "D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-9am4vv"
-      binary: "D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-9am4vv"
+      source: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-hiwjai"
+      binary: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-hiwjai"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1848,11 +1704,11 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: 'D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-9am4vv'
+        Change Dir: 'D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-hiwjai'
         
-        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_88837
-        [1/2] C:\\msys64\\ucrt64\\bin\\c++.exe -DCMAKE_HAVE_LIBC_PTHREAD  -std=c++17 -o CMakeFiles/cmTC_88837.dir/src.cxx.obj -c D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-9am4vv/src.cxx
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe   CMakeFiles/cmTC_88837.dir/src.cxx.obj -o cmTC_88837.exe -Wl,--out-implib,libcmTC_88837.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_949e5
+        [1/2] C:\\msys64\\ucrt64\\bin\\g++.exe -DCMAKE_HAVE_LIBC_PTHREAD  -std=c++17 -o CMakeFiles/cmTC_949e5.dir/src.cxx.obj -c D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-hiwjai/src.cxx
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\g++.exe   CMakeFiles/cmTC_949e5.dir/src.cxx.obj -o cmTC_949e5.exe -Wl,--out-implib,libcmTC_949e5.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
         
       exitCode: 0
   -
@@ -1909,27 +1765,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6CoreToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6coretools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6CoreTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6coretools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -1961,8 +1817,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2054,27 +1912,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6GuiToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6guitools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6GuiTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6guitools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2106,8 +1964,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2196,27 +2056,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6WidgetsToolsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6widgetstools-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6WidgetsTools.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6widgetstools.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2248,8 +2108,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2308,8 +2170,8 @@ events:
     checks:
       - "Performing Test HAVE_STDATOMIC"
     directories:
-      source: "D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-tzq31h"
-      binary: "D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-tzq31h"
+      source: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-08jk1t"
+      binary: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-08jk1t"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2320,11 +2182,11 @@ events:
       variable: "HAVE_STDATOMIC"
       cached: true
       stdout: |
-        Change Dir: 'D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-tzq31h'
+        Change Dir: 'D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-08jk1t'
         
-        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_38caf
-        [1/2] C:\\msys64\\ucrt64\\bin\\c++.exe -DHAVE_STDATOMIC  -std=c++17 -o CMakeFiles/cmTC_38caf.dir/src.cxx.obj -c D:/uni/OOP/project/build/CMakeFiles/CMakeScratch/TryCompile-tzq31h/src.cxx
-        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\c++.exe   CMakeFiles/cmTC_38caf.dir/src.cxx.obj -o cmTC_38caf.exe -Wl,--out-implib,libcmTC_38caf.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
+        Run Build Command(s): C:/msys64/ucrt64/bin/ninja.exe -v cmTC_499d5
+        [1/2] C:\\msys64\\ucrt64\\bin\\g++.exe -DHAVE_STDATOMIC  -std=c++17 -o CMakeFiles/cmTC_499d5.dir/src.cxx.obj -c D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/CMakeScratch/TryCompile-08jk1t/src.cxx
+        [2/2] C:\\WINDOWS\\system32\\cmd.exe /C "cd . && C:\\msys64\\ucrt64\\bin\\g++.exe   CMakeFiles/cmTC_499d5.dir/src.cxx.obj -o cmTC_499d5.exe -Wl,--out-implib,libcmTC_499d5.dll.a -Wl,--major-image-version,0,--minor-image-version,0  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 && cd ."
         
       exitCode: 0
   -
@@ -2385,27 +2247,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6EntryPointPrivateConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6EntryPointPrivateConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6entrypointprivate-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6entrypointprivate-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6EntryPointPrivate.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6EntryPointPrivate.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6entrypointprivate.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6entrypointprivate.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6EntryPointPrivate.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6EntryPointPrivate.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6entrypointprivate.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6entrypointprivate.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2421,8 +2283,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2488,6 +2352,9 @@ events:
       - "windeployqt"
     candidate_directories:
       - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/ucrt64/sbin/"
+      - "C:/msys64/ucrt64/"
+      - "C:/msys64/ucrt64/bin/"
       - "C:/Users/iT/.gemini/antigravity/bin/"
       - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
       - "C:/Windows/System32/"
@@ -2518,9 +2385,6 @@ events:
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/msys64/ucrt64/sbin/"
-      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/"
       - "C:/Program Files (x86)/TicTacToeOOP/sbin/"
       - "C:/Program Files (x86)/TicTacToeOOP/"
@@ -2528,8 +2392,10 @@ events:
       - "C:/msys64/ucrt64/bin/windeployqt.com"
     found: "C:/msys64/ucrt64/bin/windeployqt.exe"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2620,27 +2486,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6CoreConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6core-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6core-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6Core.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6core.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -2672,8 +2538,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2740,6 +2608,8 @@ events:
     names:
       - "vulkan/vulkan.h"
     candidate_directories:
+      - "C:/msys64/ucrt64/include/"
+      - "C:/msys64/ucrt64/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Users/iT/.gemini/antigravity/bin/"
       - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
@@ -2769,44 +2639,14 @@ events:
       - "C:/Program Files/"
       - "C:/Program Files (x86)/include/"
       - "C:/Program Files (x86)/"
-      - "C:/msys64/ucrt64/include/"
-      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/TicTacToeOOP/include/"
       - "C:/Program Files (x86)/TicTacToeOOP/"
-    searched_directories:
-      - "C:/msys64/ucrt64/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/.gemini/antigravity/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Roaming/Antigravity/bin/vulkan/vulkan.h"
-      - "C:/Windows/System32/vulkan/vulkan.h"
-      - "C:/Windows/vulkan/vulkan.h"
-      - "C:/Windows/System32/wbem/vulkan/vulkan.h"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/vulkan/vulkan.h"
-      - "C:/Windows/System32/OpenSSH/vulkan/vulkan.h"
-      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/vulkan/vulkan.h"
-      - "C:/Program Files/HP/OMEN-Broadcast/Common/vulkan/vulkan.h"
-      - "C:/ProgramData/chocolatey/bin/vulkan/vulkan.h"
-      - "C:/Program Files/dotnet/vulkan/vulkan.h"
-      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/vulkan/vulkan.h"
-      - "C:/Program Files/nodejs/vulkan/vulkan.h"
-      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/vulkan/vulkan.h"
-      - "C:/Program Files/Git/cmd/vulkan/vulkan.h"
-      - "C:/Users/iT/.local/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/msys64/mingw64/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Local/Microsoft/WindowsApps/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Local/Python/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Roaming/npm/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Local/Programs/cursor/resources/app/bin/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/vulkan/vulkan.h"
-      - "C:/Users/iT/AppData/Local/Python/pythoncore-3.14-64/Scripts/vulkan/vulkan.h"
-      - "C:/Program Files/include/vulkan/vulkan.h"
-      - "C:/Program Files/vulkan/vulkan.h"
-      - "C:/Program Files (x86)/include/vulkan/vulkan.h"
-      - "C:/Program Files (x86)/vulkan/vulkan.h"
     found: "C:/msys64/ucrt64/include/"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -2873,6 +2713,8 @@ events:
     names:
       - "vulkan-1"
     candidate_directories:
+      - "C:/msys64/ucrt64/lib/"
+      - "C:/msys64/ucrt64/"
       - "C:/msys64/ucrt64/bin/"
       - "C:/Users/iT/.gemini/antigravity/bin/"
       - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
@@ -2902,46 +2744,16 @@ events:
       - "C:/Program Files/"
       - "C:/Program Files (x86)/lib/"
       - "C:/Program Files (x86)/"
-      - "C:/msys64/ucrt64/lib/"
-      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/TicTacToeOOP/lib/"
       - "C:/Program Files (x86)/TicTacToeOOP/"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/"
       - "/bin/"
-    searched_directories:
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/Users/iT/.gemini/antigravity/bin/"
-      - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
-      - "C:/Windows/System32/"
-      - "C:/Windows/"
-      - "C:/Windows/System32/wbem/"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
-      - "C:/Windows/System32/OpenSSH/"
-      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Program Files/HP/OMEN-Broadcast/Common/"
-      - "C:/ProgramData/chocolatey/bin/"
-      - "C:/Program Files/dotnet/"
-      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
-      - "C:/Program Files/nodejs/"
-      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
-      - "C:/Program Files/Git/cmd/"
-      - "C:/Users/iT/.local/bin/"
-      - "C:/Users/iT/msys64/mingw64/bin/"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/Users/iT/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/iT/AppData/Local/Python/bin/"
-      - "C:/Users/iT/AppData/Roaming/npm/"
-      - "C:/Users/iT/AppData/Local/Programs/cursor/resources/app/bin/"
-      - "C:/Users/iT/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim/"
-      - "C:/Users/iT/AppData/Local/Python/pythoncore-3.14-64/Scripts/"
-      - "C:/Program Files/lib/"
-      - "C:/Program Files/"
-      - "C:/Program Files (x86)/lib/"
-      - "C:/Program Files (x86)/"
     found: "C:/msys64/ucrt64/lib/libvulkan-1.dll.a"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -3013,6 +2825,9 @@ events:
       - "glslc"
     candidate_directories:
       - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/ucrt64/sbin/"
+      - "C:/msys64/ucrt64/"
+      - "C:/msys64/ucrt64/bin/"
       - "C:/Users/iT/.gemini/antigravity/bin/"
       - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
       - "C:/Windows/System32/"
@@ -3043,13 +2858,19 @@ events:
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/msys64/ucrt64/sbin/"
-      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/"
       - "C:/Program Files (x86)/TicTacToeOOP/sbin/"
       - "C:/Program Files (x86)/TicTacToeOOP/"
     searched_directories:
+      - "C:/msys64/ucrt64/bin/glslc.com"
+      - "C:/msys64/ucrt64/bin/glslc.exe"
+      - "C:/msys64/ucrt64/bin/glslc"
+      - "C:/msys64/ucrt64/sbin/glslc.com"
+      - "C:/msys64/ucrt64/sbin/glslc.exe"
+      - "C:/msys64/ucrt64/sbin/glslc"
+      - "C:/msys64/ucrt64/glslc.com"
+      - "C:/msys64/ucrt64/glslc.exe"
+      - "C:/msys64/ucrt64/glslc"
       - "C:/msys64/ucrt64/bin/glslc.com"
       - "C:/msys64/ucrt64/bin/glslc.exe"
       - "C:/msys64/ucrt64/bin/glslc"
@@ -3143,15 +2964,6 @@ events:
       - "C:/Program Files (x86)/glslc.com"
       - "C:/Program Files (x86)/glslc.exe"
       - "C:/Program Files (x86)/glslc"
-      - "C:/msys64/ucrt64/bin/glslc.com"
-      - "C:/msys64/ucrt64/bin/glslc.exe"
-      - "C:/msys64/ucrt64/bin/glslc"
-      - "C:/msys64/ucrt64/sbin/glslc.com"
-      - "C:/msys64/ucrt64/sbin/glslc.exe"
-      - "C:/msys64/ucrt64/sbin/glslc"
-      - "C:/msys64/ucrt64/glslc.com"
-      - "C:/msys64/ucrt64/glslc.exe"
-      - "C:/msys64/ucrt64/glslc"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/glslc.com"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/glslc.exe"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/glslc"
@@ -3163,8 +2975,10 @@ events:
       - "C:/Program Files (x86)/TicTacToeOOP/glslc"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -3232,6 +3046,9 @@ events:
       - "glslangValidator"
     candidate_directories:
       - "C:/msys64/ucrt64/bin/"
+      - "C:/msys64/ucrt64/sbin/"
+      - "C:/msys64/ucrt64/"
+      - "C:/msys64/ucrt64/bin/"
       - "C:/Users/iT/.gemini/antigravity/bin/"
       - "C:/Users/iT/AppData/Roaming/Antigravity/bin/"
       - "C:/Windows/System32/"
@@ -3262,13 +3079,19 @@ events:
       - "C:/Program Files (x86)/bin/"
       - "C:/Program Files (x86)/sbin/"
       - "C:/Program Files (x86)/"
-      - "C:/msys64/ucrt64/bin/"
-      - "C:/msys64/ucrt64/sbin/"
-      - "C:/msys64/ucrt64/"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/"
       - "C:/Program Files (x86)/TicTacToeOOP/sbin/"
       - "C:/Program Files (x86)/TicTacToeOOP/"
     searched_directories:
+      - "C:/msys64/ucrt64/bin/glslangValidator.com"
+      - "C:/msys64/ucrt64/bin/glslangValidator.exe"
+      - "C:/msys64/ucrt64/bin/glslangValidator"
+      - "C:/msys64/ucrt64/sbin/glslangValidator.com"
+      - "C:/msys64/ucrt64/sbin/glslangValidator.exe"
+      - "C:/msys64/ucrt64/sbin/glslangValidator"
+      - "C:/msys64/ucrt64/glslangValidator.com"
+      - "C:/msys64/ucrt64/glslangValidator.exe"
+      - "C:/msys64/ucrt64/glslangValidator"
       - "C:/msys64/ucrt64/bin/glslangValidator.com"
       - "C:/msys64/ucrt64/bin/glslangValidator.exe"
       - "C:/msys64/ucrt64/bin/glslangValidator"
@@ -3362,15 +3185,6 @@ events:
       - "C:/Program Files (x86)/glslangValidator.com"
       - "C:/Program Files (x86)/glslangValidator.exe"
       - "C:/Program Files (x86)/glslangValidator"
-      - "C:/msys64/ucrt64/bin/glslangValidator.com"
-      - "C:/msys64/ucrt64/bin/glslangValidator.exe"
-      - "C:/msys64/ucrt64/bin/glslangValidator"
-      - "C:/msys64/ucrt64/sbin/glslangValidator.com"
-      - "C:/msys64/ucrt64/sbin/glslangValidator.exe"
-      - "C:/msys64/ucrt64/sbin/glslangValidator"
-      - "C:/msys64/ucrt64/glslangValidator.com"
-      - "C:/msys64/ucrt64/glslangValidator.exe"
-      - "C:/msys64/ucrt64/glslangValidator"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/glslangValidator.com"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/glslangValidator.exe"
       - "C:/Program Files (x86)/TicTacToeOOP/bin/glslangValidator"
@@ -3382,8 +3196,10 @@ events:
       - "C:/Program Files (x86)/TicTacToeOOP/glslangValidator"
     found: false
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -3474,27 +3290,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6GuiConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6gui-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6Gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6gui.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3526,8 +3342,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -3610,27 +3428,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6WidgetsConfig.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6widgets-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6Widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6widgets.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -3662,8 +3480,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"
@@ -3748,27 +3568,27 @@ events:
         CMAKE_FIND_ROOT_PATH_MODE: "BOTH"
     candidates:
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/Qt6Config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/Qt6Config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/qt6-config.cmake"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/qt6-config.cmake"
         mode: "config"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/lib/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/Qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
-        path: "D:/uni/OOP/project/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
+        path: "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/pkgRedirects/share/cps/qt6.cps"
         mode: "cps"
         reason: "no_exist"
       -
@@ -4056,8 +3876,10 @@ events:
       mode: "config"
       version: "6.12.1"
     search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/msys64/ucrt64"
       ENV{PATH}:
-        - "C:\\msys64\\ucrt64\\bin"
+        - "C:/msys64/ucrt64/bin"
         - "C:/Users/iT/.gemini/antigravity/bin"
         - "C:\\Users\\iT\\AppData\\Roaming\\Antigravity\\bin"
         - "C:\\windows\\system32"

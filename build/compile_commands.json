@@ -1,0 +1,98 @@
+[
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\tictactoe_core_autogen\\mocs_compilation.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\build\\tictactoe_core_autogen\\mocs_compilation.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/mocs_compilation.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/tictactoe_core_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\Board.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\Board.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/Board.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/Board.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\RandomStrategy.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\RandomStrategy.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/RandomStrategy.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/RandomStrategy.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\MediumStrategy.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\MediumStrategy.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/MediumStrategy.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/MediumStrategy.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\MinimaxStrategy.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\MinimaxStrategy.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/MinimaxStrategy.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/MinimaxStrategy.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\Player.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\Player.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/Player.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/Player.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\HumanPlayer.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\HumanPlayer.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/HumanPlayer.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/HumanPlayer.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\ComputerPlayer.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\ComputerPlayer.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/ComputerPlayer.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/ComputerPlayer.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\ScoreBoard.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\ScoreBoard.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/ScoreBoard.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/ScoreBoard.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_core_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -Wall -Wextra -Wpedantic -o CMakeFiles\\tictactoe_core.dir\\src\\core\\Game.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\core\\Game.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/core/Game.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_core.dir/src/core/Game.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -g -std=c++17 -o CMakeFiles\\tictactoe_gui.dir\\tictactoe_gui_autogen\\mocs_compilation.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\build\\tictactoe_gui_autogen\\mocs_compilation.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/mocs_compilation.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_gui.dir/tictactoe_gui_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -g -std=c++17 -o CMakeFiles\\tictactoe_gui.dir\\src\\main.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\main.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/main.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_gui.dir/src/main.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -g -std=c++17 -o CMakeFiles\\tictactoe_gui.dir\\src\\gui\\BoardWidget.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\gui\\BoardWidget.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/gui/BoardWidget.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_gui.dir/src/gui/BoardWidget.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NEEDS_QMAIN -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -isystem C:/msys64/ucrt64/include/qt6/QtWidgets -isystem C:/msys64/ucrt64/include/qt6 -isystem C:/msys64/ucrt64/include/qt6/QtCore -isystem C:/msys64/ucrt64/share/qt6/mkspecs/win32-g++ -isystem C:/msys64/ucrt64/include/qt6/QtGui -g -std=c++17 -o CMakeFiles\\tictactoe_gui.dir\\src\\gui\\MainWindow.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\src\\gui\\MainWindow.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/src/gui/MainWindow.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_gui.dir/src/gui/MainWindow.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_tests_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -o CMakeFiles\\tictactoe_tests.dir\\tictactoe_tests_autogen\\mocs_compilation.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\build\\tictactoe_tests_autogen\\mocs_compilation.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/build/tictactoe_tests_autogen/mocs_compilation.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_tests.dir/tictactoe_tests_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "D:/uni/OOP/TIC-TAC-TOE/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -ID:/uni/OOP/TIC-TAC-TOE/build/tictactoe_tests_autogen/include -ID:/uni/OOP/TIC-TAC-TOE/include -g -std=c++17 -o CMakeFiles\\tictactoe_tests.dir\\tests\\test_tictactoe.cpp.obj -c D:\\uni\\OOP\\TIC-TAC-TOE\\tests\\test_tictactoe.cpp",
+  "file": "D:/uni/OOP/TIC-TAC-TOE/tests/test_tictactoe.cpp",
+  "output": "D:/uni/OOP/TIC-TAC-TOE/build/CMakeFiles/tictactoe_tests.dir/tests/test_tictactoe.cpp.obj"
+}
+]

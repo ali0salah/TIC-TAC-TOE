@@ -1,5 +1,5 @@
-D:/uni/OOP/project/build/tictactoe_gui_autogen/I7R55NYTZA/moc_BoardWidget.cpp: D:/uni/OOP/project/include/tictactoe/gui/BoardWidget.hpp \
-  D:/uni/OOP/project/build/tictactoe_gui_autogen/moc_predefs.h \
+D:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/I7R55NYTZA/moc_BoardWidget.cpp: D:/uni/OOP/TIC-TAC-TOE/include/tictactoe/gui/BoardWidget.hpp \
+  D:/uni/OOP/TIC-TAC-TOE/build/tictactoe_gui_autogen/moc_predefs.h \
   C:/msys64/ucrt64/include/_mingw.h \
   C:/msys64/ucrt64/include/_mingw_locale.h \
   C:/msys64/ucrt64/include/_mingw_mac.h \
@@ -387,5 +387,5 @@ D:/uni/OOP/project/build/tictactoe_gui_autogen/I7R55NYTZA/moc_BoardWidget.cpp: D
   C:/msys64/ucrt64/include/wchar.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/mm_malloc.h \
   C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/16.2.0/include/stdbool.h \
-  D:/uni/OOP/project/include/tictactoe/Board.hpp \
-  D:/uni/OOP/project/include/tictactoe/Types.hpp
+  D:/uni/OOP/TIC-TAC-TOE/include/tictactoe/Board.hpp \
+  D:/uni/OOP/TIC-TAC-TOE/include/tictactoe/Types.hpp

@@ -1,2 +1,2 @@
-TicTacToeUnitTests 5 0.0331162
+TicTacToeUnitTests 1 0.179148
 ---
