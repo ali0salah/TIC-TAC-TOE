@@ -98,3 +98,12 @@ Or run the test executable directly:
 
 - [UML Class Diagram](docs/UML_Class_Diagram.md)
 - [Minimax Algorithm Explanation](docs/Minimax_Explanation.md)
+
+## OOP Principles Applied
+
+1. **Abstraction**: `Player` defines the abstract contract `chooseMove(const Board&)` and `Strategy` defines the abstract contract `selectMove(const Board&, Mark)`.
+2. **Inheritance**: `HumanPlayer` and `ComputerPlayer` inherit from `Player`. `RandomStrategy`, `MediumStrategy`, and `MinimaxStrategy` inherit from `Strategy`. `InvalidMoveException` and `GameStateException` inherit from `std::runtime_error`.
+3. **Polymorphism**: `Game` stores `std::unique_ptr<Player>` and calls `currentPlayer_->chooseMove(board_)` without branching on player type. `ComputerPlayer` delegates move selection to `std::unique_ptr<Strategy>` via `strategy_->selectMove(...)`.
+4. **Encapsulation**: `Board` keeps `grid_` and `moveCount_` private and only permits mutation via validated methods (`placeMark`, `placeMarkOrThrow`, `reset`). `Game` encapsulates turn order, scoring, and round state.
+5. **Strategy Pattern**: Computer difficulty (`Easy`, `Medium`, `Hard`) can be swapped dynamically by changing the `Strategy` object on `ComputerPlayer` without modifying `ComputerPlayer` or `Game`.
+6. **Separation of Concerns**: All core game logic (`Board`, `Player`, `Strategy`, `Game`, `ScoreBoard`) lives in pure standard C++17 with zero Qt dependencies, enabling standalone unit testing.

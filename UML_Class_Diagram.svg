@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2156" height="1433" viewBox="0 0 2156 1433">
+  <rect x="0" y="0" width="2156" height="1433" fill="#F6F7F8"/>
+  <text x="1078" y="28" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1F2937">
+    Project 3: Tic-Tac-Toe (X-O) — UML Class Diagram
+  </text>
+  <line x1="386" y1="277" x2="510" y2="277" stroke="#222222" stroke-width="1.6"/><polygon points="386,277 393.0,271 400,277 393.0,283" fill="#222222" stroke="#222222" stroke-width="1.4"/><polyline points="502,271.8 510,277 502,282.2" fill="none" stroke="#222222" stroke-width="1.6"/><text x="448" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">owns</text><line x1="225" y1="495" x2="225" y2="565" stroke="#222222" stroke-width="1.6"/><polygon points="225,495 219,502.0 225,509 231,502.0" fill="#222222" stroke="#222222" stroke-width="1.4"/><polyline points="219.8,557 225,565 230.2,557" fill="none" stroke="#222222" stroke-width="1.6"/><text x="233" y="534" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">contains</text><line x1="410" y1="706" x2="490" y2="706" stroke="#222222" stroke-width="1.6" stroke-dasharray="6,4"/><polyline points="482,700.8 490,706 482,711.2" fill="none" stroke="#222222" stroke-width="1.6"/><text x="450" y="699" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">renders</text><line x1="699" y1="577" x2="699" y2="652" stroke="#222222" stroke-width="1.6"/><polygon points="699,577 693,584.0 699,591 705,584.0" fill="#222222" stroke="#222222" stroke-width="1.4"/><polyline points="693.8,644 699,652 704.2,644" fill="none" stroke="#222222" stroke-width="1.6"/><text x="707" y="618" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">owns (1)</text><polyline points="888,542 922,542 922,1156 816,1156" fill="none" stroke="#222222" stroke-width="1.6"/><polygon points="888,542 895.0,536 902,542 895.0,548" fill="#222222" stroke="#222222" stroke-width="1.4"/><polyline points="824,1150.8 816,1156 824,1161.2" fill="none" stroke="#222222" stroke-width="1.6"/><text x="930" y="849" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">owns (1)</text><line x1="888" y1="153" x2="1193" y2="153" stroke="#222222" stroke-width="1.6"/><polygon points="888,153 895.0,147 902,153 895.0,159" fill="#222222" stroke="#222222" stroke-width="1.4"/><polyline points="1185,147.8 1193,153 1185,158.2" fill="none" stroke="#222222" stroke-width="1.6"/><text x="1040" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">manages (2)</text><line x1="1386" y1="278" x2="1386" y2="302" stroke="#222222" stroke-width="1.7"/><polygon points="1386,266 1378.2,278 1393.8,278" fill="#FFFFFF" stroke="#222222" stroke-width="1.6"/><line x1="1153" y1="302" x2="1599" y2="302" stroke="#222222" stroke-width="1.7"/><line x1="1153" y1="302" x2="1153" y2="346" stroke="#222222" stroke-width="1.7"/><line x1="1599" y1="302" x2="1599" y2="346" stroke="#222222" stroke-width="1.7"/><line x1="1599" y1="522" x2="1599" y2="597" stroke="#222222" stroke-width="1.6"/><polygon points="1599,522 1593,529.0 1599,536 1605,529.0" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/><polyline points="1593.8,589 1599,597 1604.2,589" fill="none" stroke="#222222" stroke-width="1.6"/><text x="1609" y="563" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">uses (1)</text><line x1="1599" y1="744" x2="1599" y2="768" stroke="#222222" stroke-width="1.7" stroke-dasharray="6,4"/><polygon points="1599,732 1591.2,744 1606.8,744" fill="#FFFFFF" stroke="#222222" stroke-width="1.6"/><line x1="1077" y1="768" x2="1905" y2="768" stroke="#222222" stroke-width="1.7" stroke-dasharray="6,4"/><line x1="1077" y1="768" x2="1077" y2="812" stroke="#222222" stroke-width="1.7" stroke-dasharray="6,4"/><line x1="1469" y1="768" x2="1469" y2="812" stroke="#222222" stroke-width="1.7" stroke-dasharray="6,4"/><line x1="1905" y1="768" x2="1905" y2="812" stroke="#222222" stroke-width="1.7" stroke-dasharray="6,4"/>
+  <rect x="40" y="60" width="346" height="435" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="40" y="60" width="346" height="46" fill="#DAE8FC" stroke="#333333" stroke-width="1.6"/>
+<line x1="40" y1="310" x2="386" y2="310" stroke="#333333" stroke-width="1.4"/>
+<text x="213" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2F4F2F">«QMainWindow»</text>
+<text x="213" y="96" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">MainWindow</text>
+<text x="50" y="124" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-game_: Game</text>
+<text x="50" y="143" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-boardWidget_: BoardWidget*</text>
+<text x="50" y="162" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-pvpRadio_: QRadioButton*</text>
+<text x="50" y="181" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-pvcRadio_: QRadioButton*</text>
+<text x="50" y="200" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-difficultyCombo_: QComboBox*</text>
+<text x="50" y="219" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-symbolCombo_: QComboBox*</text>
+<text x="50" y="238" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-firstMoveCombo_: QComboBox*</text>
+<text x="50" y="257" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-statusLabel_: QLabel*</text>
+<text x="50" y="276" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-scoreLabel_: QLabel*</text>
+<text x="50" y="295" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-aiTimer_: QTimer*</text>
+<text x="50" y="328" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+MainWindow(parent: QWidget*)</text>
+<text x="50" y="347" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-setupUi(): void</text>
+<text x="50" y="366" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-refreshUi(): void</text>
+<text x="50" y="385" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-scheduleAiMoveIfNeeded(): void</text>
+<text x="50" y="404" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-onCellClicked(row: int, col: int): void</text>
+<text x="50" y="423" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-onModeOrConfigChanged(): void</text>
+<text x="50" y="442" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-onDifficultyChanged(): void</text>
+<text x="50" y="461" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-onNewRound(): void</text>
+<text x="50" y="480" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-onResetScore(): void</text><rect x="40" y="565" width="370" height="283" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="40" y="565" width="370" height="46" fill="#DAE8FC" stroke="#333333" stroke-width="1.6"/>
+<line x1="40" y1="701" x2="410" y2="701" stroke="#333333" stroke-width="1.4"/>
+<text x="225" y="581" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2F4F2F">«QWidget»</text>
+<text x="225" y="601" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">BoardWidget</text>
+<text x="50" y="629" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-board_: Board</text>
+<text x="50" y="648" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-activeMark_: Mark</text>
+<text x="50" y="667" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-interactive_: bool</text>
+<text x="50" y="686" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-hoveredCell_: optional&lt;Position&gt;</text>
+<text x="50" y="719" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+BoardWidget(parent: QWidget*)</text>
+<text x="50" y="738" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+setBoard(board: Board): void</text>
+<text x="50" y="757" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+setActiveMark(mark: Mark): void</text>
+<text x="50" y="776" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+setInteractive(interactive: bool): void</text>
+<text x="50" y="795" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+cellClicked(row: int, col: int)  [signal]</text>
+<text x="50" y="814" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">#paintEvent(event: QPaintEvent*): void</text>
+<text x="50" y="833" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">#mousePressEvent(event: QMouseEvent*): void</text><rect x="510" y="40" width="378" height="537" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="510" y="40" width="378" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="510" y1="278" x2="888" y2="278" stroke="#333333" stroke-width="1.4"/>
+<text x="699" y="63" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">Game</text>
+<text x="520" y="92" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-board_: Board</text>
+<text x="520" y="111" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-mode_: GameMode</text>
+<text x="520" y="130" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-difficulty_: Difficulty</text>
+<text x="520" y="149" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-player1Mark_: Mark</text>
+<text x="520" y="168" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-firstMover_: FirstMover</text>
+<text x="520" y="187" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-player1_: unique_ptr&lt;Player&gt;</text>
+<text x="520" y="206" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-player2_: unique_ptr&lt;Player&gt;</text>
+<text x="520" y="225" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-currentPlayer_: Player*</text>
+<text x="520" y="244" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-scores_: ScoreBoard</text>
+<text x="520" y="263" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-roundScored_: bool</text>
+<text x="520" y="296" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+Game()</text>
+<text x="520" y="315" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+configure(mode, diff, mark, first): void</text>
+<text x="520" y="334" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+setDifficulty(difficulty: Difficulty): void</text>
+<text x="520" y="353" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+startNewRound(): void</text>
+<text x="520" y="372" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+resetScores(): void</text>
+<text x="520" y="391" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+submitHumanMove(pos: Position): bool</text>
+<text x="520" y="410" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+advanceTurn(): bool</text>
+<text x="520" y="429" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+isCurrentPlayerHuman(): bool</text>
+<text x="520" y="448" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+currentPlayer(): const Player&amp;</text>
+<text x="520" y="467" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+board(): const Board&amp;</text>
+<text x="520" y="486" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+scores(): const ScoreBoard&amp;</text>
+<text x="520" y="505" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+status(): GameStatus</text>
+<text x="520" y="524" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" text-decoration="underline">+createStrategy(diff): unique_ptr&lt;Strategy&gt;</text>
+<text x="520" y="543" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-rebuildPlayers(): void</text>
+<text x="520" y="562" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-switchTurn(): void</text><rect x="490" y="652" width="370" height="347" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="490" y="652" width="370" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="490" y1="757" x2="860" y2="757" stroke="#333333" stroke-width="1.4"/>
+<text x="675" y="675" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">Board</text>
+<text x="500" y="704" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" text-decoration="underline">+kSize: int = 3</text>
+<text x="500" y="723" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-grid_: array&lt;array&lt;Mark, 3&gt;, 3&gt;</text>
+<text x="500" y="742" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-moveCount_: int</text>
+<text x="500" y="775" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+Board()</text>
+<text x="500" y="794" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+reset(): void</text>
+<text x="500" y="813" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+isValidPosition(pos: Position): bool</text>
+<text x="500" y="832" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+isEmpty(pos: Position): bool</text>
+<text x="500" y="851" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+placeMark(pos: Position, mark: Mark): bool</text>
+<text x="500" y="870" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+placeMarkOrThrow(pos, mark): void</text>
+<text x="500" y="889" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+at(pos: Position): Mark</text>
+<text x="500" y="908" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+availableMoves(): vector&lt;Position&gt;</text>
+<text x="500" y="927" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+isFull(): bool</text>
+<text x="500" y="946" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+checkWinner(): Mark</text>
+<text x="500" y="965" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+winningLine(): optional&lt;WinLine&gt;</text>
+<text x="500" y="984" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+status(): GameStatus</text><rect x="510" y="1049" width="306" height="214" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="510" y="1049" width="306" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="510" y1="1154" x2="816" y2="1154" stroke="#333333" stroke-width="1.4"/>
+<text x="663" y="1072" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">ScoreBoard</text>
+<text x="520" y="1101" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-player1Wins_: int = 0</text>
+<text x="520" y="1120" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-player2Wins_: int = 0</text>
+<text x="520" y="1139" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-draws_: int = 0</text>
+<text x="520" y="1172" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+recordResult(status, p1Mark): void</text>
+<text x="520" y="1191" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+reset(): void</text>
+<text x="520" y="1210" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+player1Wins(): int</text>
+<text x="520" y="1229" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+player2Wins(): int</text>
+<text x="520" y="1248" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+draws(): int</text><rect x="1193" y="40" width="386" height="226" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="1193" y="40" width="386" height="46" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="1193" y1="138" x2="1579" y2="138" stroke="#333333" stroke-width="1.4"/>
+<text x="1386" y="56" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2F4F2F">«abstract»</text>
+<text x="1386" y="76" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" font-style="italic">Player</text>
+<text x="1203" y="104" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">#symbol_: Mark</text>
+<text x="1203" y="123" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">#name_: string</text>
+<text x="1203" y="156" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+Player(symbol: Mark, name: string)</text>
+<text x="1203" y="175" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+~Player()</text>
+<text x="1203" y="194" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+symbol(): Mark</text>
+<text x="1203" y="213" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+name(): const string&amp;</text>
+<text x="1203" y="232" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" font-style="italic">+chooseMove(board: Board): optional&lt;Position&gt;</text>
+<text x="1203" y="251" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" font-style="italic">+isHuman(): bool</text><rect x="960" y="346" width="386" height="176" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="960" y="346" width="386" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="960" y1="413" x2="1346" y2="413" stroke="#333333" stroke-width="1.4"/>
+<text x="1153" y="369" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">HumanPlayer</text>
+<text x="970" y="398" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-pendingMove_: optional&lt;Position&gt;</text>
+<text x="970" y="431" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+HumanPlayer(symbol: Mark, name: string)</text>
+<text x="970" y="450" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+setPendingMove(pos: Position): void</text>
+<text x="970" y="469" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+clearPendingMove(): void</text>
+<text x="970" y="488" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+chooseMove(board: Board): optional&lt;Position&gt;</text>
+<text x="970" y="507" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+isHuman(): bool</text><rect x="1386" y="346" width="426" height="176" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="1386" y="346" width="426" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="1386" y1="413" x2="1812" y2="413" stroke="#333333" stroke-width="1.4"/>
+<text x="1599" y="369" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">ComputerPlayer</text>
+<text x="1396" y="398" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-strategy_: unique_ptr&lt;Strategy&gt;</text>
+<text x="1396" y="431" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+ComputerPlayer(symbol, name, strategy)</text>
+<text x="1396" y="450" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+setStrategy(strategy: unique_ptr&lt;Strategy&gt;): void</text>
+<text x="1396" y="469" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+strategyName(): string</text>
+<text x="1396" y="488" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+chooseMove(board: Board): optional&lt;Position&gt;</text>
+<text x="1396" y="507" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+isHuman(): bool</text><rect x="1390" y="597" width="418" height="135" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="1390" y="597" width="418" height="46" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="1390" y1="661" x2="1808" y2="661" stroke="#333333" stroke-width="1.4"/>
+<text x="1599" y="613" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2F4F2F">«interface»</text>
+<text x="1599" y="633" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" font-style="italic">Strategy</text>
+<text x="1400" y="679" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+~Strategy()</text>
+<text x="1400" y="698" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" font-style="italic">+selectMove(board: Board, aiMark: Mark): Position</text>
+<text x="1400" y="717" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" font-style="italic">+name(): string</text><rect x="920" y="812" width="314" height="157" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="920" y="812" width="314" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="920" y1="879" x2="1234" y2="879" stroke="#333333" stroke-width="1.4"/>
+<text x="1077" y="835" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">RandomStrategy</text>
+<text x="930" y="864" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-rng_: mt19937</text>
+<text x="930" y="897" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+RandomStrategy()</text>
+<text x="930" y="916" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+RandomStrategy(seed: unsigned int)</text>
+<text x="930" y="935" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+selectMove(board, aiMark): Position</text>
+<text x="930" y="954" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+name(): string</text><rect x="1260" y="812" width="418" height="176" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="1260" y="812" width="418" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="1260" y1="879" x2="1678" y2="879" stroke="#333333" stroke-width="1.4"/>
+<text x="1469" y="835" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">MediumStrategy</text>
+<text x="1270" y="864" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">-rng_: mt19937</text>
+<text x="1270" y="897" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+MediumStrategy()</text>
+<text x="1270" y="916" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+MediumStrategy(seed: unsigned int)</text>
+<text x="1270" y="935" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+selectMove(board, aiMark): Position</text>
+<text x="1270" y="954" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+name(): string</text>
+<text x="1270" y="973" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" text-decoration="underline">-findWinningMove(board, mark): optional&lt;Position&gt;</text><rect x="1704" y="812" width="402" height="123" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="1704" y="812" width="402" height="34" fill="#D5E8D4" stroke="#333333" stroke-width="1.6"/>
+<line x1="1704" y1="864" x2="2106" y2="864" stroke="#333333" stroke-width="1.4"/>
+<text x="1905" y="835" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">MinimaxStrategy</text>
+<text x="1714" y="882" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+selectMove(board, aiMark): Position</text>
+<text x="1714" y="901" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">+name(): string</text>
+<text x="1714" y="920" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A" text-decoration="underline">-minimax(board, depth, max, ai, opp, a, b): int</text><rect x="40" y="903" width="386" height="226" fill="#FFFFFF" stroke="#333333" stroke-width="1.6"/>
+<rect x="40" y="903" width="386" height="46" fill="#FFF2CC" stroke="#333333" stroke-width="1.6"/>
+<line x1="40" y1="1077" x2="426" y2="1077" stroke="#333333" stroke-width="1.4"/>
+<text x="233" y="919" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#2F4F2F">«Types.hpp»</text>
+<text x="233" y="939" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111">Types &amp; Exceptions</text>
+<text x="50" y="967" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">Mark { None, X, O }</text>
+<text x="50" y="986" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">GameMode { PlayerVsPlayer, PlayerVsComputer }</text>
+<text x="50" y="1005" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">Difficulty { Easy, Medium, Hard }</text>
+<text x="50" y="1024" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">GameStatus { InProgress, XWon, OWon, Draw }</text>
+<text x="50" y="1043" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">Position { row: int, col: int }</text>
+<text x="50" y="1062" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">WinLine { start, middle, end }</text>
+<text x="50" y="1095" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">InvalidMoveException : runtime_error</text>
+<text x="50" y="1114" font-family="Consolas, Segoe UI, monospace" font-size="12.5" fill="#1A1A1A">GameStateException : runtime_error</text>
+  
+    <rect x="510" y="1293" width="320" height="108" rx="6" fill="#FFFFFF" stroke="#BBBBBB" stroke-width="1.2"/>
+    <text x="524" y="1315" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#222222">UML Notation Legend</text>
+    <line x1="524" y1="1333" x2="572" y2="1333" stroke="#222222" stroke-width="1.6"/>
+    <polygon points="572,1333 561,1327 561,1339" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+    <text x="584" y="1337" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">Inheritance (extends)</text>
+
+    <line x1="524" y1="1355" x2="572" y2="1355" stroke="#222222" stroke-width="1.6" stroke-dasharray="5,3"/>
+    <polygon points="572,1355 561,1349 561,1361" fill="#FFFFFF" stroke="#222222" stroke-width="1.5"/>
+    <text x="584" y="1359" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">Realization (implements interface)</text>
+
+    <polygon points="524,1377 531,1372 538,1377 531,1382" fill="#222222" stroke="#222222" stroke-width="1.3"/>
+    <line x1="538" y1="1377" x2="572" y2="1377" stroke="#222222" stroke-width="1.6"/>
+    <text x="584" y="1381" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#333333">Composition (owns) / ◇ Aggregation</text>
+    
+</svg>
